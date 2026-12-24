@@ -16,3 +16,35 @@ h1 {
   text-align: center;
   text-transform: uppercase;
 }
+
+p {
+  margin: 0;
+  padding: 0 1rem 1rem;
+  font-size: clamp(1.125rem, 2.5vw, 2rem);
+  text-align: center;
+}
+
+main {
+  text-align: center;
+}
+
+.button {
+  display: inline-block;
+  margin: 0.5rem 1rem 1rem;
+  padding: 0.875rem 1.75rem;
+  border-radius: 0.5rem;
+  background: #000;
+  color: #fff;
+  font-size: 1.125rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.button:hover {
+  background: #333;
+}
+
+.button:focus-visible {
+  outline: 3px solid #0969da;
+  outline-offset: 3px;
+}
